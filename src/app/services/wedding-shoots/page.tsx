@@ -7,18 +7,18 @@ import Copyrights from "@/components/Copyrights";
 import Packages from "@/components/ServicesCat/Packages";
 import weddingShootsPricings from "../../../../public/data/services/weddingShootsPricings.json";
 import WhatsAppButton from "@/components/Whatsapputton";
-import Seo from "@/components/Seo";
+import type { Metadata } from 'next';
 
+export const metadata: Metadata = {
+    title: "Wedding Photography in Sri Lanka | Queenlens",
+    description: "Celebrate your big day with Queenlens wedding photography in Sri Lanka. Elegant, timeless wedding and bridal shots in Colombo, Kandy and beyond.",
+    alternates: { canonical: "/services/wedding-shoots" },
+};
 
 export default function WeddingShoots() {
-    const title = "Wedding Photography | Queenlens Captures Your Big Day";
-    const description = "Celebrate your love story with Queenlens wedding photography. Elegant and timeless shots to cherish forever.";
-    const keywords = "wedding photography, bridal portraits, wedding photographers near me";
-
 
     return(
         <>
-        <Seo title = {title} description={description} keywords={keywords}/>
 
         <main>
         <Header/>

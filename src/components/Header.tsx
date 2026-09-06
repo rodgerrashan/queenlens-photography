@@ -16,7 +16,7 @@ const Header: React.FC = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navLinks = [
-    { href: "/home", label: "Home" },
+    { href: "/", label: "Home" },
     { href: "/gallery", label: "Gallery" },
     { href: "/about", label: "About" },
     { href: "/services", label: "Services" },
@@ -34,7 +34,7 @@ const Header: React.FC = () => {
       <div className="container mx-auto flex justify-between items-center">
         {/* Logo */}
         <div className="text-2xl font-bold">
-          <Link href="/home">
+          <Link href="/">
             <Image
               src={"/images/logo/brand.png"}
               alt="QueenLens Photography"

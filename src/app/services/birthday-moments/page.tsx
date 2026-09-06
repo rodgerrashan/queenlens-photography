@@ -7,21 +7,18 @@ import Copyrights from "@/components/Copyrights";
 import Packages from "@/components/ServicesCat/Packages";
 import bdayShootsPricings from "../../../../public/data/services/birthdayMomentsPricings.json";
 import WhatsAppButton from "@/components/Whatsapputton";
-import Seo from "@/components/Seo";
+import type { Metadata } from 'next';
 
+export const metadata: Metadata = {
+    title: "Birthday Photography in Sri Lanka | Queenlens",
+    description: "Make birthdays unforgettable with creative birthday photoshoots by Queenlens in Sri Lanka. Perfect for all ages and themes.",
+    alternates: { canonical: "/services/birthday-moments" },
+};
 
 export default function BirthdayMoments() {
 
-    const title = "Birthday Photography | Celebrate Special Days with Queenlens";
-  const description = "Make birthdays unforgettable with creative birthday photoshoots by Queenlens. Perfect for all ages and themes.";
-  const keywords = "birthday photography, party photoshoots, birthday celebration portraits";
-
-
     return(
         <>
-        <Seo title = {title} description={description} keywords={keywords}/>
-
-
 
         <main>
         <Header/>

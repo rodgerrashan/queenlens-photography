@@ -7,17 +7,18 @@ import Packages from "@/components/ServicesCat/Packages";
 import casualClicksPricings from "../../../../public/data/services/EventMemoriesPricings.json";
 import WhatsAppButton from "@/components/Whatsapputton";
 
-import Seo from "@/components/Seo";
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: "Event Photography in Sri Lanka | Queenlens",
+    description: "From corporate events to private celebrations, trust Queenlens for expert event photography coverage across Sri Lanka.",
+    alternates: { canonical: "/services/event-memories" },
+};
 
 export default function EventMemories() {
 
-const title = "Event Photography | Professional Coverage by Queenlens";
-  const description = "From corporate events to private celebrations, trust Queenlens for expert event photography that captures every detail.";
-  const keywords = "event photography, corporate event photographers, celebration coverage";
     return (
         <>
-        <Seo title = {title} description={description} keywords={keywords}/>
-
 
         <main>
         <Header />

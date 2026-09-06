@@ -59,7 +59,7 @@ export default function ResetPasswordForm() {
             >
                 <div className="bg-white rounded-2xl shadow-lg p-6 w-full max-w-sm flex flex-col items-center justify-center">
                     <div className="text-2xl font-bold mb-4">
-                        <Link href="/home">
+                        <Link href="/">
                             <Image
                                 src={'/images/logo/brand.png'}
                                 alt="QueenLens Photography"

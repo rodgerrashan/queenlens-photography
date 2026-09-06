@@ -13,12 +13,15 @@ import section1_images from '../../../public/data/gallery/galleryLayout1.json';
 import section2_images from '../../../public/data/gallery/galleryLayout2.json';
 // import section3_images from '../../../public/data/gallery/galleryLayout3.json';
 
-
-
-import Seo from '@/components/Seo';
+import type { Metadata } from 'next';
 
 // import PromoPopup from '@/components/PromoPopUp';
 
+export const metadata: Metadata = {
+  title: "Photography Gallery | Sri Lanka Wedding & Portrait Shots",
+  description: "Browse the Queenlens Photography gallery: wedding, couple, baby, birthday, graduation and event photos captured across Sri Lanka.",
+  alternates: { canonical: "/gallery" },
+};
 
 type HomeProps = object;
 
@@ -34,16 +37,8 @@ const Gallery: React.FC<HomeProps> = () => {
 
 
 
-  const title = "Queenlens Photography Gallery | Stunning Visuals";
-  const description = "Explore the Queenlens Photography gallery showcasing breathtaking shots from weddings, events, portraits, and more. Let our visuals inspire you.";
-  const keywords = "photography gallery, Queenlens photos, wedding gallery, event gallery, portrait gallery, professional photography showcase";
-
-
   return (
     <>
-
-    <Seo title = {title} description={description} keywords={keywords}/>
-
 
     <main>
     <Header/>

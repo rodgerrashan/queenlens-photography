@@ -1,5 +1,6 @@
 
 import React from 'react';
+import type { Metadata } from 'next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Copyrights from '@/components/Copyrights';
@@ -10,20 +11,19 @@ import Why from '@/components/About/Why';
 import WhatsAppButton from '@/components/Whatsapputton';
 import BehindScenes from '@/components/About/BehindScene';
 // import Image from 'next/image';
-import Seo from '@/components/Seo';
 
 // import PromoPopup from '@/components/PromoPopUp';
 
-const AboutPage = () => {
-    
-    const title = "About Queenlens Photography | Passionate Storytellers";
-    const description = "Learn about Queenlens Photography's journey and dedication to capturing your special moments with creativity and professionalism.";
-    const keywords = "about Queenlens Photography, photography team, professional photographers, creative storytelling";
+export const metadata: Metadata = {
+    title: "About Queenlens Photography | Sri Lanka's Storytellers",
+    description: "Meet the team behind Queenlens Photography, a Sri Lanka based studio dedicated to capturing weddings, portraits and events with creativity and professionalism.",
+    alternates: { canonical: "/about" },
+};
 
+const AboutPage = () => {
     return (
         <div>
 
-            <Seo title={title} description={description} keywords={keywords}/>
             <main>
             <Header/>
             {/* <PromoPopup/> */}

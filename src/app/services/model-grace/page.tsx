@@ -6,18 +6,19 @@ import Copyrights from "@/components/Copyrights";
 import Packages from "@/components/ServicesCat/Packages";
 import casualClicksPricings from "../../../../public/data/services/ModelGracePricings.json";
 import WhatsAppButton from "@/components/Whatsapputton";
-import Seo from "@/components/Seo";
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: "Model Photography in Sri Lanka | Queenlens",
+    description: "Elevate your portfolio with professional model and fashion photography by Queenlens in Sri Lanka. Fashion-forward, creative imagery tailored to you.",
+    alternates: { canonical: "/services/model-grace" },
+};
 
 export default function ModelGrace() {
-
-    const title = "Model Photography | Fashion & Glamour by Queenlens";
-    const description = "Elevate your portfolio with professional model shoots by Queenlens. Fashion-forward and creative imagery tailored to you.";
-    const keywords = "model photography, fashion photoshoots, glamour portraits";
 
     return (
         <>
 
-        <Seo title = {title} description={description} keywords={keywords}/>
         <main>
 
         <Header />

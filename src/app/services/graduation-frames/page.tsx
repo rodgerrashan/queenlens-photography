@@ -7,21 +7,18 @@ import Copyrights from "@/components/Copyrights";
 import Packages from "@/components/ServicesCat/Packages";
 import weddingShootsPricings from "../../../../public/data/services/garduationFramesPricings.json";
 import WhatsAppButton from "@/components/Whatsapputton";
-import Seo from "@/components/Seo";
+import type { Metadata } from 'next';
 
+export const metadata: Metadata = {
+    title: "Graduation Photography in Sri Lanka | Queenlens",
+    description: "Mark your academic milestones with stunning graduation photography by Queenlens in Sri Lanka. Perfect for keepsakes and announcements.",
+    alternates: { canonical: "/services/graduation-frames" },
+};
 
 export default function GraduationFrames() {
-    const title = "Graduation Photography | Celebrate Achievements with Queenlens";
-  const description = "Mark your academic milestones with stunning graduation photos by Queenlens. Perfect for keepsakes and announcements.";
-  const keywords = "graduation photography, academic portraits, milestone photoshoots";
-
 
     return(
         <>
-
-
-<Seo title = {title} description={description} keywords={keywords}/>
-
 
         <main>
         <Header/>

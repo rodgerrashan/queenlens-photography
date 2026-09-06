@@ -9,24 +9,19 @@ import Reachus from '@/components/contact/Reachus';
 import FinalNotes from '@/components/contact/FinalNotes';
 import WhatsAppButton from '@/components/Whatsapputton';
 // import Image from 'next/image';
-import Seo from '@/components/Seo';
+import type { Metadata } from 'next';
 // import PromoPopup from '@/components/PromoPopUp';
 
-
-
+export const metadata: Metadata = {
+    title: "Contact Us | Book Your Photoshoot in Sri Lanka",
+    description: "Get in touch with Queenlens Photography to book your wedding, portrait or event shoot in Sri Lanka. We respond quickly via call, email or WhatsApp.",
+    alternates: { canonical: "/contact" },
+};
 
 const ContactPage = () => {
 
-    const title = "Contact Queenlens Photography | Let's Work Together";
-    const description = "Get in touch with Queenlens Photography for inquiries or bookings. We're here to bring your vision to life through stunning imagery.";
-    const keywords = "contact Queenlens Photography, photography booking, professional photographers contact";
-
-  
-
     return (
         <div>
-            <Seo title = {title} description={description} keywords={keywords}/>
-
 
             <main>
             <Header/>

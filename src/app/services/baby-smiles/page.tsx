@@ -6,17 +6,18 @@ import Copyrights from "@/components/Copyrights";
 import Packages from "@/components/ServicesCat/Packages";
 import babySmilesPricings from "../../../../public/data/services/babySmilesPricings.json";
 import WhatsAppButton from "@/components/Whatsapputton";
-import Seo from "@/components/Seo";
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: "Baby Photography in Sri Lanka | Queenlens",
+    description: "Preserve your baby's first moments with professional newborn and baby photography by Queenlens in Sri Lanka. Cute, heartwarming shots guaranteed.",
+    alternates: { canonical: "/services/baby-smiles" },
+};
 
 export default function BabySmiles() {
 
-    const title = "Baby Photography | Adorable Moments by Queenlens";
-  const description = "Preserve your baby's first moments with professional baby photography by Queenlens. Cute and heartwarming shots guaranteed.";
-  const keywords = "baby photography, newborn photoshoot, baby portraits";
     return (
         <>
-        <Seo title = {title} description={description} keywords={keywords}/>
-
 
         <main>
         <Header />

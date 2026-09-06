@@ -6,17 +6,18 @@ import Copyrights from "@/components/Copyrights";
 import Packages from "@/components/ServicesCat/Packages";
 import coupleMemoriesPricings from "../../../../public/data/services/coupleMemoriesPricings.json";
 import WhatsAppButton from "@/components/Whatsapputton";
-import Seo from "@/components/Seo";
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: "Couple Photography in Sri Lanka | Queenlens",
+    description: "Capture your love story with Queenlens couple photography in Sri Lanka. Perfect for engagements, pre-shoots or celebrating your bond.",
+    alternates: { canonical: "/services/couple-memories" },
+};
 
 export default function CoupleMemories() {
-    const title = "Couple Photography | Romantic Shoots by Queenlens";
-  const description = "Capture your love with Queenlens couple shoots. Perfect for engagements or just celebrating your bond.";
-  const keywords = "couple photography, engagement photoshoots, romantic portraits";
+
     return (
         <>
-        <Seo title = {title} description={description} keywords={keywords}/>
-
-
 
         <main>
 

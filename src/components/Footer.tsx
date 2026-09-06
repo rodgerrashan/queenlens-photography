@@ -8,7 +8,7 @@ const Footer = () => {
       <footer className='container mx-auto px-2 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5'>
         {/* Section 01: Branding */}
         <div className='flex flex-col items-start justify-start mb-5'>
-          <Link href='/home'>
+          <Link href='/'>
             <Image
               src={'/images/logo/brand.png'}
               alt='QueenLens Photography'
@@ -31,7 +31,7 @@ const Footer = () => {
             <h3 className='text-xl font-bold mb-2'>Quick Links</h3>
             <ul className='space-y-2 text-gray-600'>
   <li>
-    <Link href="/home" className="hover:text-blue-950 transition">
+    <Link href="/" className="hover:text-blue-950 transition">
       Home
     </Link>
   </li>

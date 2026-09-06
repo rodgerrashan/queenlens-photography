@@ -80,7 +80,7 @@ const TermsAndConditions: React.FC = () => {
 
             <div className='flex flex-col md:flex-row items-center justify-center gap-2 py-2 mb-5 px-2'>
             <div className="text-2xl pb-5 font-bold md:pb-0" >
-                <Link href="/home">
+                <Link href="/">
             <Image
               src="/images/logo/brand.png"
               alt="QueenLens Photography"
