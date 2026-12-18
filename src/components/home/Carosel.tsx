@@ -64,6 +64,7 @@ export default function Carousel() {
               height={3000}
               alt={slides[currentIndex].alt}
               className="w-full h-full object-cover"
+              style={{ objectPosition: slides[currentIndex].position }}
               priority={currentIndex === 0}
               loading={currentIndex === 0 ? "eager" : "lazy"}
               sizes="(max-width: 640px) 100vw, (max-width: 1280px) 80vw, 2000px"

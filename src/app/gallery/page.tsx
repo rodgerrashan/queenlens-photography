@@ -7,10 +7,13 @@ import MasonryGallery from '@/components/gallery/masonryGallery';
 // import Image from 'next/image';
 import MoreShots from '@/components/gallery/moreShots';
 import WhatsAppButton from '@/components/Whatsapputton';
-import QueenlensGalleryUpdate from '@/components/gallery/galleryUpdate';
+// import QueenlensGalleryUpdate from '@/components/gallery/galleryUpdate';
 
 import section1_images from '../../../public/data/gallery/galleryLayout1.json';
 import section2_images from '../../../public/data/gallery/galleryLayout2.json';
+// Latest photos, ranked best-first (top half / second half)
+import section4_images from '../../../public/data/gallery/galleryLayout4.json';
+import section5_images from '../../../public/data/gallery/galleryLayout5.json';
 // import section3_images from '../../../public/data/gallery/galleryLayout3.json';
 
 import type { Metadata } from 'next';
@@ -45,7 +48,18 @@ const Gallery: React.FC<HomeProps> = () => {
     {/* <PromoPopup/> */}
     <SubHeading/>
 
-    <QueenlensGalleryUpdate/>
+    {/* "Gallery update coming soon" banner — hidden now that the new photos are live */}
+    {/* <QueenlensGalleryUpdate/> */}
+
+{/* Latest work — best new photos first */}
+    <div className = "container mx-auto py-2 px-4 max-w-5xl ">
+    <MasonryGallery
+      images={section4_images}
+      columnsCountBreakPoints={{ 640: 2, 900: 3}}
+      gapSize={12}
+      animateLoad={true}
+    />
+    </div>
 
     {/* Uncomment this section if you want to add a third section later */}
 
@@ -53,7 +67,7 @@ const Gallery: React.FC<HomeProps> = () => {
     <div className = "container mx-auto py-2 px-4 max-w-5xl ">
     <MasonryGallery
       images={section3_images}
-      columnsCountBreakPoints={{ 350: 2, 900: 3}}
+      columnsCountBreakPoints={{ 640: 2, 900: 3}}
       gapSize={12}
       animateLoad={true}
     />
@@ -64,7 +78,7 @@ const Gallery: React.FC<HomeProps> = () => {
     <div className = "container mx-auto py-2 px-4 max-w-5xl ">
     <MasonryGallery
       images={section1_images}
-      columnsCountBreakPoints={{ 350: 2, 900: 3}}
+      columnsCountBreakPoints={{ 640: 2, 900: 3}}
       gapSize={12}
       animateLoad={true}
     />
@@ -83,8 +97,18 @@ const Gallery: React.FC<HomeProps> = () => {
     <div className = "container mx-auto py-2 px-4 max-w-5xl ">
     <MasonryGallery
       images={section2_images}
-      columnsCountBreakPoints={{ 350: 2,  900: 3}}
+      columnsCountBreakPoints={{ 640: 2, 900: 3}}
       gapSize={16}
+      animateLoad={true}
+    />
+    </div>
+
+{/* Latest work — rest of the new photos */}
+    <div className = "container mx-auto py-2 px-4 max-w-5xl ">
+    <MasonryGallery
+      images={section5_images}
+      columnsCountBreakPoints={{ 640: 2, 900: 3}}
+      gapSize={12}
       animateLoad={true}
     />
     </div>

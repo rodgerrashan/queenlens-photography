@@ -1,105 +1,98 @@
 [
-  
-  
   {
     "id": 1,
     "src": "/images/gallery/section1/natural-model-photography-queenlens.jpg",
-    "width": 2400,
+    "width": 800,
     "height": 1200,
     "alt": "natural model photography queenlens - queenlens photography",
-    "blurDataURL": "/images/gallery/section1/natural-model-photography-queenlens.jpg"
-},
+    "blurDataURL": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABwAgCdASoLABAAAsBMJbACdAYulnY6eqks1RIAAP7YQ4mrp+5yPFZ5Uz1plb3F8bKItuSsHdtv2aRZPnqlecP+up4LYGKZ/5bXsx13ejWbxXK6KhGkbpoHyChOU5Y5SmY1sEj1c+Ap1Bb9XuPGprdMkXDWKTe76cDQAAAA"
+  },
   {
     "id": 2,
     "src": "/images/gallery/section1/blooming-flower-nature-photography-queenlens.jpg",
     "width": 1200,
     "height": 1200,
     "alt": "blooming flower nature photography queenlens - queenlens photography",
-    "blurDataURL": "/images/gallery/section1/blooming-flower-nature-photography-queenlens.jpg"
-},
-{
-  "id": 3,
-  "src": "/images/gallery/section1/model-photoshoot-blooming-season-kandy.jpg",
-  "width": 1000,
-  "height": 1200,
-  "alt": "model photoshoot blooming season kandy - queenlens photography",
-  "blurDataURL": "/images/gallery/section1/model-photoshoot-blooming-season-kandy.jpg"
-},
+    "blurDataURL": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAABQAwCdASoQABAAAsBMJbACdLoAngDeGfJuJmEwDZwK209cAAD+6V9kJZt5BO13fl2zfGR2FAl8rnP4jFXiGWr6vDMmR6QOJO4M5JT3gg3SG5vccpe5eVpc8CjzQpcT8JmvTSjlU1cYe+RO1RBHIs6vLtKnJHVTpbqwqPJj4L1tv7WnkEywbHu5R39W5C4lBvCh+yYD/ksvXeOfxmTh7jrv3vt8QWD9vfy3e/kxvOkka5c8GsAAAA=="
+  },
+  {
+    "id": 3,
+    "src": "/images/gallery/section1/model-photoshoot-blooming-season-kandy.jpg",
+    "width": 800,
+    "height": 1200,
+    "alt": "model photoshoot blooming season kandy - queenlens photography",
+    "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwAgCdASoLABAAAsBMJagCdAEDc1uDH2NIAAD+qHCrUtH3sh+j5b4IVj0+BKu3/zvLD3hZgWiEs3XZAzhhFNbSdt+FgWmkPCYYhk130Spsf2PUgVDQN3yjrcsz3bkROxQk50AA"
+  },
   {
     "id": 4,
     "src": "/images/gallery/section1/model-photoshoot-kandy.jpg",
-    "width": 800,
-    "height": 600,
+    "width": 1200,
+    "height": 800,
     "alt": ":model photoshoot kandy - queenlens photography",
-    "blurDataURL":"/images/gallery/section1/model-photoshoot-kandy.jpg"
-},
-  
-  {
-      "id": 5,
-      "src": "/images/gallery/section1/casual-model-photography-queenlens.jpg",
-      "width": 800,
-      "height": 600,
-      "alt": "",
-      "blurDataURL": "/images/gallery/section1/graduation-photography-queenlens.jpg"
+    "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoQAAsAAsBMJZQCdADFRnpsQAAA/t44gcv1VYQgP5azvPWxlRD0/tBn+u0ctXxTAar3bXsMWC6gZuG/dJB978FFd0D8DEOVYUUOemXu+9HRvIfKZg8gAA=="
   },
   {
-      "id": 6,
-      "src": "/images/gallery/section1/model-photography-queenlens.jpg",
-      "width": 800,
-      "height": 600,
-      "alt": "model photography queenlens - queenlens photography",
-      "blurDataURL": "/images/gallery/section1/model-photography-queenlens.jpg"
+    "id": 5,
+    "src": "/images/gallery/section1/casual-model-photography-queenlens.jpg",
+    "width": 1200,
+    "height": 800,
+    "alt": "",
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAsAAsBMJZQCdAEDfAe/ZUfwAP72mBoewgFmvHBg1e7k3BcqV48zw0a+UjrP0iOutV3idHfmZq82HGxhBcKGvgKcgNaVWAMOWisAAAA="
   },
-  
   {
-      "id": 7,
-      "src": "/images/gallery/section1/reading-event-photography-queenlens.jpg",
-      "width": 800,
-      "height": 600,
-      "alt": "reading event photography queenlens - queenlens photography",
-      "blurDataURL": "/images/gallery/section1/reading-event-photography-queenlens.jpg"
+    "id": 6,
+    "src": "/images/gallery/section1/model-photography-queenlens.jpg",
+    "width": 1200,
+    "height": 800,
+    "alt": "model photography queenlens - queenlens photography",
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAQCdASoQAAsAAsBMJQBOgBt/4pTMgAD9nOJiLEzjSfQTJnEGQqtxdyclJsqYJD+NvXjBFgO512APc4LSLjA3ChLud0k1PCP/eMSsjpv9VWe1mhpZrAosV6MKAAAA"
+  },
+  {
+    "id": 7,
+    "src": "/images/gallery/section1/reading-event-photography-queenlens.jpg",
+    "width": 1200,
+    "height": 800,
+    "alt": "reading event photography queenlens - queenlens photography",
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAsAAsBMJZACdADL7hEcdqAA/t1XFtBnev6F57ZeP++Yh/S0AClXJounCJRdrx4nd1ckVrtj1+Wwgz3nIrfdZt65rcqK8Zfmksgg13f3QAAA"
   },
   {
     "id": 8,
     "src": "/images/gallery/section1/graduation-photography-queenlens.jpg",
     "width": 800,
-    "height": 600,
+    "height": 1200,
     "alt": " graduation photography queenlens - queenlens photography",
-    "blurDataURL": "/images/gallery/section1/graduation-photography-queenlens.jpg"
-},
-  
-  
+    "blurDataURL": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAABQAgCdASoLABAAAsBMJZgCdAYv1bWLbCiRP/wA/vOuV2aopdnjfh6SPoup78WDG+rT/NRrgq0r1A1x1KvR2/2dEixqeB5e85nkCU8XLHLZZrHoGdn9viAiZjFpPRbLNVWJZ+sH1gwvhfOQL4AAAA=="
+  },
   {
-      "id": 9,
-      "src": "/images/gallery/section1/model-photography-on-a-bench-queenlens.jpg",
-      "width": 800,
-      "height": 600,
-      "alt": "model photography on a bench queenlens - queenlens photography  ",
-      "blurDataURL": "/images/gallery/section1/model-photography-on-a-bench-queenlens.jpg"
+    "id": 9,
+    "src": "/images/gallery/section1/model-photography-on-a-bench-queenlens.jpg",
+    "width": 800,
+    "height": 1200,
+    "alt": "model photography on a bench queenlens - queenlens photography  ",
+    "blurDataURL": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACQAgCdASoLABAAAsBMJbACdAYwTzWSW3yXfmSQAAD+z4Hxn41z2ackCZrui1gnukP1Ndopk7Y0c2DaUf6X6xzndXWYBu9QbZCgBUqxIhUTgJinezNKWwmdPZIt0e0NcKsgT7lEN5I0LgADenn9IOsn9yVLDDddHhuuvIAA"
   },
   {
     "id": 10,
     "src": "/images/gallery/section1/nature-photography-queenlens.jpg",
-    "width": 800,
-    "height": 600,
+    "width": 1200,
+    "height": 1600,
     "alt": "nature photography queenlens - queenlens photography",
-    "blurDataURL": "/images/gallery/section1/nature-photography-queenlens.jpg"
-},
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoMABAAAsBMJbACdADYuofQAAD8jReFIh2cC1eNt1jejs6FZ74AwqZChVLbG4heJ+xB5sNwlFhZBiPa/VpohAPwICJ4OwBg2+N9NfYfZ5BXAAAA"
+  },
   {
-      "id": 11,
-      "src": "/images/gallery/section1/wedding-shoot-kandy-queenlens-photography.jpg",
-      "width": 800,
-      "height": 600,
-      "alt": "wedding shoot kandy queenlens photography - queenlens photography",
-      "blurDataURL": "/images/gallery/section1/wedding-shoot-kandy-queenlens-photography.jpg"
+    "id": 11,
+    "src": "/images/gallery/section1/wedding-shoot-kandy-queenlens-photography.jpg",
+    "width": 1200,
+    "height": 800,
+    "alt": "wedding shoot kandy queenlens photography - queenlens photography",
+    "blurDataURL": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQAgCdASoQAAsAAsBMJagCdAEe8z7CFz+AAP6Rue2e39LknbGXRfamtXki/GNAkj1XHFYzv9+vo04wZdAEJu3yfVH2/+wvIxM+KMk1BLNtLY/8YaLLFyBLd986Kd/XAF2X11sb3iL48pqBcm670gAA"
   },
   {
     "id": 12,
     "src": "/images/gallery/section1/wedding-shoot-kandy-queenlens-photography-1.jpg",
-    "width": 800,
-    "height": 600,
+    "width": 1200,
+    "height": 800,
     "alt": "wedding shoot kandy queenlens photography 1 - queenlens photography",
-    "blurDataURL": "/images/gallery/section1/wedding-shoot-kandy-queenlens-photography-1.jpg"
-}
-  
+    "blurDataURL": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABQAgCdASoQAAsAAsBMJbACdAYul2cb26f9rwAA/kiHpoOI7oueSqrwz77J1xYZzU5X/i4Gy1urtS/19bXzzO5zL+E6ZIjxyrQsbd1dxP/dKJQbM+639goPJtSpQJrn+6bDqgOxMh+7CYWHyO/I8AAA"
+  }
 ]
