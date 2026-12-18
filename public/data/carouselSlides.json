@@ -3,43 +3,56 @@
     "src": "/images/carosel/queenlens-model-photoshoot-2.jpg",
     "title": "Your Story. Our Camera.",
     "description": "We make you feel confident in front of the lens. Based in Sri Lanka. Book your shoot, no fuss.",
-    "alt": "Professional model photography in srilanka, showcasing a model in a stylish pose."
+    "alt": "Professional model photography in srilanka, showcasing a model in a stylish pose.",
+    "position": "center"
   },
   {
-    "src": "/images/carosel/queenlens-model-photography.jpg",
-    "title": "Professional model posing",
-    "description": "Showcase your unique style with professional model photoshoots in Sri Lanka.",
-    "alt": "Professional model posing elegantly in a studio setting."
+    "src": "/images/carosel/queenlens-violin-portrait-photoshoot.webp",
+    "title": "Strings & Stories",
+    "description": "Creative portrait sessions with a story behind every frame.",
+    "alt": "Woman lying on grass holding a violin, smiling - Queenlens Photography",
+    "position": "85% center"
   },
   {
-    "src": "/images/carosel/queenlens-model-photography-d.jpg",
-    "title": "Pose Like a Pro",
-    "description": "Every shot is crafted to make a lasting impression",
-    "alt": "Professional model posing."
+    "src": "/images/carosel/queenlens-red-saree-forest-photoshoot.webp",
+    "title": "Timeless Saree Portraits",
+    "description": "Elegant saree photoshoots in Sri Lanka's most beautiful natural settings.",
+    "alt": "Woman in red saree resting on a fallen log in a pine forest - Queenlens Photography",
+    "position": "75% center"
   },
   {
-    "src": "/images/carosel/queenlens-wedding-photoshoot-kandy.jpg",
-    "title": "Beautiful Wedding Moments",
-    "description": "Capture the magic of your special day with our expert wedding photography services in Sri Lanka.",
-    "alt": "Bride and groom during a wedding ceremony in Kandy, Sri Lanka."
+    "src": "/images/carosel/queenlens-couple-photoshoot.webp",
+    "title": "Love, Beautifully Captured",
+    "description": "Pre-shoots, engagements and weddings, photographed with care.",
+    "alt": "Couple portrait in a garden, groom in suit and bride in maroon saree - Queenlens Photography",
+    "position": "center"
   },
-  
   {
-    "src": "/images/carosel/queenlens-casual-photoshoot.jpg",
+    "src": "/images/carosel/queenlens-dreamy-forest-photoshoot.webp",
+    "title": "Dreamy Outdoor Shoots",
+    "description": "Soft light, natural scenery and portraits that feel like a story.",
+    "alt": "Woman in mint dress lying on a log in a pine forest - Queenlens Photography",
+    "position": "15% center"
+  },
+  {
+    "src": "/images/carosel/queenlens-violin-garden-photoshoot.webp",
+    "title": "Your Passion, In Frame",
+    "description": "Show who you are with a shoot built around what you love.",
+    "alt": "Woman in white dress playing violin on the grass - Queenlens Photography",
+    "position": "30% center"
+  },
+  {
+    "src": "/images/carosel/queenlens-model-photoshoot-stone-wall.webp",
     "title": "Natural Outdoor Elegance",
-    "description": "We capture the essence of your personality in stunning photographs. Ideal for individuals, couples, or families.",
-    "alt": "Candid outdoor portrait of an individual enjoying nature."
+    "description": "We capture the essence of your personality in stunning photographs.",
+    "alt": "Woman in purple dress beside an old stone wall - Queenlens Photography",
+    "position": "70% center"
   },
   {
-    "src": "/images/carosel/queenlens-event-coverage.jpg",
-    "title": "Corporate event photography",
-    "description": "Preserve the highlights of your events with our comprehensive event photography services.",
-    "alt": "Professional corporate event coverage showcasing networking and presentations."
-  },
-  {
-    "src": "/images/carosel/queenlens-model-photography-kandy.jpg",
-    "title": "Fashion model showcasing",
-    "description": "Elevate your portfolio with high-quality professional model shoots.",
-    "alt": "Fashion model showcasing attire during a photoshoot in Kandy, Sri Lanka."
+    "src": "/images/carosel/queenlens-couple-portrait.webp",
+    "title": "Moments Worth Keeping",
+    "description": "Candid couple portraits that feel natural and real.",
+    "alt": "Couple portrait framed through a window - Queenlens Photography",
+    "position": "40% center"
   }
 ]
